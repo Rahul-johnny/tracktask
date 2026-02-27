@@ -97,7 +97,7 @@ export default function Login() {
 
               <form onSubmit={registersubmit} className="flex flex-col space-y-5" >
                 <input type="text" placeholder='Name' name='name'value={registerdata.name ?? ""} onChange={registerchange} className="w-[300px] placeholder-[#074f9c] p-3 text-black  border-white border-b-2 focus:outline-none " required />
-                <input type="tel" placeholder='Mobile Nuber' name='mobile_number'value={registerdata.mobile_number ?? ""} onChange={registerchange}  className="w-[300px] placeholder-[#074f9c] p-3 text-black  border-white border-b-2 focus:outline-none " required />
+                <input type="tel" placeholder='Mobile Number' name='mobile_number'value={registerdata.mobile_number ?? ""} onChange={registerchange}  className="w-[300px] placeholder-[#074f9c] p-3 text-black  border-white border-b-2 focus:outline-none " required />
                 <input type="email" placeholder='E-mail' name='email'value={registerdata.email ?? ""} onChange={registerchange} className="w-[300px] placeholder-[#074f9c] p-3 text-black  border-white border-b-2 focus:outline-none " required />
                 <input type="password" placeholder='Password' name='password'value={registerdata.password ?? ""} onChange={registerchange} minLength={8} className=" placeholder-[#074f9c] p-3  text-black  border-white  border-b-2 focus:outline-none" required />
                 <div className="flex justify-center items-center">
